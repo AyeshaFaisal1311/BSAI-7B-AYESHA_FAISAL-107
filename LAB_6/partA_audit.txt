@@ -1,0 +1,66 @@
+
+=== district_grid: 25 rows ===
+code                    object
+district                object
+zone                    object
+population               int64
+households               int64
+area_km2               float64
+lon                    float64
+lat                    float64
+income_pc_usd            int64
+electrification_pct     object
+solar_kw_installed       int64
+outages                  int64
+outage_minutes           int64
+duplicate keys: 1
+blank values: {'electrification_pct': 3}
+-1 codes: {'outage_minutes': 2}
+
+=== grid_daily: 3061 rows ===
+date                      object
+zone                      object
+cumulative_mwh           float64
+peak_load_mw             float64
+outage_minutes             int64
+day               datetime64[ns]
+duplicate keys: 15
+blank values: {}
+-1 codes: {'peak_load_mw': 46}
+
+=== generation_mix: 162 rows ===
+month        object
+source       object
+subsource    object
+mwh           int64
+duplicate keys: 0
+blank values: {}
+-1 codes: {}
+
+DD/MM/YYYY dates: 174 | dates not parsed: 0
+electrification values with %: 2
+persons per household: 5.7 to 5939.56
+denominator range households: 182 to 1,566,571
+denominator range outages: 3,234 to 63,237
+denominator range population: 468,000 to 10,966,000
+denominator range area_km2: 16,745.7 to 95,677.6
+P1 missing days: 12 | partial last month: True
+P2 missing days: 21 | partial last month: True
+P3 missing days: 15 | partial last month: True
+P4 missing days: 24 | partial last month: True
+P5 missing days: 36 | partial last month: True
+P6 missing days: 20 | partial last month: True
+
+all generation rows / published total: 1.9999999895966813
+largest (parts - total) difference, MWh: 2
+join misses csv->map: 0 | map->csv: 0
+
+=== checks ===
+districts: 24 | population: 57,857,000 | households: 8,908,512
+persons per household: 5.7 - 7.36
+interruptions: 388,879
+usable outage_minutes: 22 | mean interruption: 77 - 214
+zone-days kept: 3046 | slots: 3174 | never reported: 128
+unusable peak readings: 46
+P1 June 2026 energy: 1,200,239 | if summed: 574,845,315
+generation part rows: 144
