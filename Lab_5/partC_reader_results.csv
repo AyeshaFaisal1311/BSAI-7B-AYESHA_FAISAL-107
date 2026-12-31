@@ -1,0 +1,6 @@
+reader,A1,A2,A3,A_why,B1,B2,B3,B_why,overlap
+R1,Dunmere,Pellbrook,Netherby,crime rates are more in these areas,Netherby,Pellbrook,Marchford,more crime,2
+R2,Grimsby,Dunmere,Pellbrook,crimes here are more,Hollowfield,Ironbridge,Netherby,crime rate increase,0
+R3,Pellbrook,Dunmere,Grimsby,more crimes,Ironbridge,Marchford,Pellbrook,increased crime rate,1
+R4,Netherby,Pellbrook,Grimsby,more crime rate,Pellbrook,Netherby,Marchford,darker areas more crime rate,2
+R5,Grimsby,Pellbrook,Dunmere,crime are more in hose area,Marchford,Elmsworth,Netherby,crime rate more,0
