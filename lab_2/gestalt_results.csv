@@ -1,0 +1,7 @@
+participant,panel,principle,true_groups,perceived_groups,match
+eza,proximity,proximity,4,6,no
+eza,similarity,similarity,4,4,yes
+eza,enclosure,enclosure,4,4,yes
+eza,continuity,continuity,2,1,no
+eza,closure,closure,2,1,no
+eza,connection,connection,24,2,no
