@@ -1,7 +1,7 @@
 # Week 7: The dashboard (CDB601220)
 
 One screen about punctuality, fares and the next corridor. All data is **synthetic**.
-
+**Requirements:** Python 3.9+, then `pip install pandas numpy matplotlib jupyter`
 | File | What it is |
 |---|---|
 | `partA_clean.ipynb`, `partA_decisions.md` | Audit, fixes and decisions table |
